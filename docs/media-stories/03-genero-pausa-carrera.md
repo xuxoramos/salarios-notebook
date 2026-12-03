@@ -16,4 +16,4 @@ Muchas empresas presumen sus licencias de maternidad y luego no diseñan el regr
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. A la pregunta de si interrumpió o redujo su actividad profesional por más de diez meses por responsabilidades personales o familiares, respondió que sí el 21% de las mujeres (n=222) y el 9% de los hombres (n=338). Ellas lo reportan 2.3 veces más que ellos. Porcentajes sobre quienes respondieron la pregunta. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. A la pregunta de si interrumpió o redujo su actividad profesional por más de diez meses por responsabilidades personales o familiares, respondió que sí el 21% de las mujeres (n=224) y el 9% de los hombres (n=340). Ellas lo reportan 2.4 veces más que ellos. Porcentajes sobre quienes respondieron la pregunta. Preliminar y de muestra autoseleccionada._

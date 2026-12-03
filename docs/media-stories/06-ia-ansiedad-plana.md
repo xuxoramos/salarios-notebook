@@ -16,4 +16,4 @@ Aquí hay un consuelo genuino, y conviene decirlo sin cinismo. Si la incertidumb
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Confianza en que las habilidades sigan siendo relevantes en tres años, en escala de 1 a 5: media de 3.3. Por experiencia, de 0 a 3 años promedia 3.4 (3.38) y de 16 años en adelante 3.4 (3.42). Quienes usan agentes promedian 3.2 contra 3.4 del resto. El 21% de quienes respondieron marca 2 o menos. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Confianza en que las habilidades sigan siendo relevantes en tres años, en escala de 1 a 5: media de 3.3. Por experiencia, de 0 a 3 años promedia 3.4 (3.38) y de 16 años en adelante 3.4 (3.42). Quienes usan agentes promedian 3.2 contra 3.4 del resto. El 21% de quienes respondieron marca 2 o menos. Preliminar y de muestra autoseleccionada._

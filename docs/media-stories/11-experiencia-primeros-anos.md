@@ -16,4 +16,4 @@ Este dato explica por qué tantos juniors se sienten mal pagados, porque de hech
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base por experiencia en el sector: 0 a 2 años 25,500 pesos (n=66), 3 a 5 años 40,000 (n=109), 6 a 10 años 60,000 (n=152), 11 a 20 años 82,500 (n=206). De 0 a 2 años a 11 a 20 años, el sueldo se multiplica 3.2 veces. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base por experiencia en el sector: 0 a 2 años 25,500 pesos (n=66), 3 a 5 años 40,000 (n=110), 6 a 10 años 60,000 (n=153), 11 a 20 años 82,500 (n=208). De 0 a 2 años a 11 a 20 años, el sueldo se multiplica 3.2 veces. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._

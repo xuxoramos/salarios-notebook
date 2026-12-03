@@ -187,10 +187,10 @@ footer.end{text-align:center; padding:30px 0 10px; color:var(--muted); font-fami
         fig:function(){return barsH(L.company_size.slice().sort(function(a,b){return a.median-b.median;}).map(function(d){return {label:d.label+" empl.", value:d.median};}), {accentFn:function(d,i){return i===0?"var(--women)":"var(--bar)";}});},
         prose:["La empresa más chica paga la mediana más baja de todas. El tamaño compra estructura, presupuesto y rangos salariales más altos."],
         cap:"Mediana por tamaño de empresa. La más chica, "+sizeSmallEntry.label+", en "+pf(sizeSmallEntry.median)+". Asociación. El tamaño marca estructura y presupuesto." },
-      { eyebrow:"Certificaciones", title:"Certificarse ayuda, pero poco",
+      { eyebrow:"Certificaciones", title:SG_PH.certs(L.certs).title,
         fig:function(){return compare({label:"Con certificación", value:L.certs.with_median},{label:"Sin certificación", value:L.certs.without_median}, "+"+L.certs.pct_delta+"%", {c2:"var(--men)"});},
-        prose:["Tener al menos una certificación activa se asocia con un sueldo más alto. La diferencia es real pero modesta. No es la transformación que venden los cursos."],
-        cap:"Con certificación "+pf(L.certs.with_median)+" contra "+pf(L.certs.without_median)+" sin ninguna. La mitad de la muestra tiene alguna. Asociación, no causa. Certificarse y ganar más pueden venir juntos." }
+        prose:[SG_PH.certs(L.certs).line],
+        cap:"Con certificación "+pf(L.certs.with_median)+" contra "+pf(L.certs.without_median)+" sin ninguna. La mitad de la muestra tiene alguna. "+SG_PH.certs(L.certs).ci+" Asociación, no causa. Certificarse y ganar más pueden venir juntos." }
     ]},
     { num:"Acto 2", name:"Lo que el número esconde", color:"var(--women)", kicker:"La misma mediana cuenta dos historias según el género.", findings:[
       { eyebrow:"La brecha", title:"Hombres y mujeres no parten del mismo número", big:G.raw.gap_pct+"%", bigcoral:true,

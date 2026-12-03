@@ -227,9 +227,9 @@ footer.sg .chip img{height:34px; width:auto; display:block}
 
 <section class="scene wrap" data-scene>
   <div class="eyebrow rv">Certificaciones</div>
-  <h2 class="rv d1">Certificarse ayuda, pero poco.</h2>
+  <h2 class="rv d1" id="certsTitle">&nbsp;</h2>
   <div class="fig rv d2"><div data-fig="certs"></div><div class="cap" data-cap="certs"></div></div>
-  <div class="body rv d3"><p>Tener al menos una certificación activa se asocia con un sueldo más alto. La diferencia es real pero modesta. No es la transformación que venden los cursos.</p></div>
+  <div class="body rv d3"><p id="certsLine">&nbsp;</p></div>
 </section>
 
 <!-- ACT 2 -->
@@ -460,8 +460,11 @@ footer.sg .chip img{height:34px; width:auto; display:block}
   setCap("company_size", "Mediana por tamaño de empresa. La más chica, "+cs_sorted[0].label+", en "+pesoFull(cs_sorted[0].median)+". Asociación. El tamaño marca estructura y presupuesto.");
 
   // certs
+  var CE=SG_PH.certs(L.certs);
+  document.getElementById("certsTitle").textContent = CE.title+(/[?.]$/.test(CE.title)?"":".");
+  document.getElementById("certsLine").textContent = CE.line;
   setFig("certs", compare({label:"Con certificación", value:L.certs.with_median}, {label:"Sin certificación", value:L.certs.without_median}, "+"+L.certs.pct_delta+"%", {c1:"var(--bar)", c2:"var(--men)"}));
-  setCap("certs", "Con al menos una certificación activa "+pesoFull(L.certs.with_median)+" contra "+pesoFull(L.certs.without_median)+" sin ninguna. La mitad de la muestra tiene alguna. n="+L.certs.with_n+"/"+L.certs.without_n+". Asociación, no causa. Certificarse y ganar más pueden venir juntos.");
+  setCap("certs", "Con al menos una certificación activa "+pesoFull(L.certs.with_median)+" contra "+pesoFull(L.certs.without_median)+" sin ninguna. La mitad de la muestra tiene alguna. n="+L.certs.with_n+"/"+L.certs.without_n+". "+CE.ci+" Asociación, no causa. Certificarse y ganar más pueden venir juntos.");
 
   // gender raw
   document.getElementById("rawGap").textContent = G.raw.gap_pct+"%";

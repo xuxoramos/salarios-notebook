@@ -73,9 +73,9 @@ Arranca con los datos más sólidos para generar confianza; deja los de muestra 
 | 10 | 14 Certificaciones | rompe mitos |
 | 11 | 10 Industria | identidad de sector |
 | 12 | 08 Diáspora EE.UU. | carnada, para compartir en redes de diáspora |
-| 13 | 16 Vibe coding | novedoso, muy compartible, dato sólido (n=232) |
+| 13 | 16 Vibe coding | novedoso, muy compartible, dato sólido (n=234) |
 | 14 | 15 Rol en IA | prima de rol, refuerza el ángulo de carrera (n=36) |
-| 15 | 17 Roles 100% IA | carnada pura, mercado emergente (n=73) |
+| 15 | 17 Roles 100% IA | carnada pura, mercado emergente (n=74) |
 | 16 | 06 Mapa de LATAM | cierre "llena el mapa" |
 
 ---
@@ -96,7 +96,7 @@ Formato base para rediseño. Las tarjetas actuales siguen esta estructura.
 |---|---|---|---|
 | `kicker` | Etiqueta superior (la pregunta "¿Cuánto vale tu ___?" o "SG Tech Pulse 2026"). Mayúsculas. | 30 px | 700 |
 | `stat` | La cifra estrella (ej. `2.2×`, `+64%`). | 340 px | 900 |
-| `stat.sm` | Variante para cifras/textos largos (ej. `90%`, `−25%`, `+11%`). | 210 px | 900 |
+| `stat.sm` | Variante para cifras/textos largos (ej. `91%`, `−25%`, `+8%`). | 210 px | 900 |
 | `head` | Titular que explica la cifra. | 66 px | 800 |
 | `sub` | Detalle o cifras de apoyo. | 40 px | 500 |
 | `fine` | Letra chica: tamaño de muestra y advertencia metodológica. | 24 px | normal |
@@ -119,15 +119,15 @@ Regla de diseño: no repetir el mismo tema en tarjetas consecutivas del carrusel
 
 ## 4. Fuente de datos y método
 
-- **Fuente:** SG Tech Pulse 2026, corte de **787 respuestas** (19 de noviembre de 2026). 712 son de residentes en México (90%).
-- **Población:** las tarjetas de segmento (02 a 05, 07 y 10 a 14) usan solo a **residentes en México** con salario reportado (n=642). La tarjeta 06 (Mapa de LATAM) cuenta respuestas de toda la muestra (712 de 787).
+- **Fuente:** SG Tech Pulse 2026, corte de **792 respuestas** (3 de diciembre de 2026). 717 son de residentes en México (91%).
+- **Población:** las tarjetas de segmento (02 a 05, 07 y 10 a 14) usan solo a **residentes en México** con salario reportado (n=647). La tarjeta 06 (Mapa de LATAM) cuenta respuestas de toda la muestra (717 de 792).
 - **Métrica:** mediana del **salario base mensual**. Quien reportó en USD se convierte a MXN con tipo de cambio 18.5. La mediana en MXN se divide entre 18.5 para mostrarla en USD/mes. Se descartan salarios fuera de un rango aproximado de 8,000 a 400,000 pesos al mes.
-- **Mediana de referencia:** $3,243 USD/mes ($60,000 MXN a TC 18.5, residentes en México con salario, n=642). La mediana de la muestra completa también es $60,000 MXN. En el corte anterior era ~$3,445.
+- **Mediana de referencia:** $3,243 USD/mes ($60,000 MXN a TC 18.5, residentes en México con salario, n=647). La mediana de la muestra completa es $60,300 MXN. La de México no cambió contra el corte de noviembre.
 - **Excepciones de población:**
   - Tarjetas 09 (Seguridad) y 15 (Rol en IA): mediana del rol en la **muestra completa**, comparada contra la mediana de México.
   - Tarjeta 08 (Diáspora): residentes en Estados Unidos (n=26, 16 con sueldo reportado). Mediana $11,500 USD/mes.
-  - Tarjetas 16 y 17 (bloque de IA): **muestra completa** (`docs/GENERAL_FINDINGS_2026.md`, 2026-11-19).
-- Los porcentajes se calculan sobre quienes respondieron cada pregunta. La adopción de agentes (tarjeta 16) se calcula sobre quienes respondieron la pregunta de generación de código (117 de 232), no sobre las 787. El equity (tarjeta 13) lo recibe 18% de los residentes en México que respondieron esa pregunta (n=623).
+  - Tarjetas 16 y 17 (bloque de IA): **muestra completa** (`docs/GENERAL_FINDINGS_2026.md`, 2026-12-03).
+- Los porcentajes se calculan sobre quienes respondieron cada pregunta. La adopción de agentes (tarjeta 16) se calcula sobre quienes respondieron la pregunta de generación de código (118 de 234), no sobre las 792. El equity (tarjeta 13) lo recibe 18% de los residentes en México que respondieron esa pregunta (n=627).
 - Las cifras son **preliminares y de muestra autoseleccionada**. No representan al sector completo. Representan a quien ha respondido hasta hoy.
 
 ---
@@ -150,7 +150,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** 2.2×
 - **Head:** Quien usa inglés todo el día gana 2.2× lo de quien no lo usa.
 - **Sub:** Mediana: $4,324 vs $1,978 USD al mes.
-- **Letra chica:** Mediana bruta USD/mes, residentes en México, sin ajustar por experiencia. Todo el tiempo n=160, nunca n=47. Muestra autoseleccionada.
+- **Letra chica:** Mediana bruta USD/mes, residentes en México, sin ajustar por experiencia. Todo el tiempo n=162, nunca n=47. Muestra autoseleccionada.
 - **CTA:** Que tu inglés cuente
 
 > **Copy para redes:** Quien usa inglés todo el día reporta 2.2× lo de quien no lo usa: $4,324 vs $1,978 al mes (mediana, residentes en México). ¿Tu inglés se está pagando o te lo estás regalando? Pon tu número.
@@ -161,7 +161,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** +42%
 - **Head:** Trabajar para una empresa de otro país paga ~42% más.
 - **Sub:** Mediana $4,595 vs $3,243 USD al mes (empleador local).
-- **Letra chica:** n=86 con empleador extranjero, residentes en México. Mediana bruta USD/mes. Muestra preliminar.
+- **Letra chica:** n=87 con empleador extranjero, residentes en México. Mediana bruta USD/mes. Muestra preliminar.
 - **CTA:** Presume para quién trabajas
 
 > **Copy para redes:** Trabajar para una empresa de fuera paga ~42% más: $4,595 vs $3,243 al mes. ¿Local o extranjero? Presume para quién trabajas.
@@ -172,10 +172,10 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** +33%
 - **Head:** Quien usa AWS reporta 33% más que la mediana.
 - **Sub:** Google Cloud +25% · Azure +15%. AWS: $4,324 USD al mes.
-- **Letra chica:** AWS n=95, Azure n=62. Google Cloud tiene solo 15 respuestas, muy pocas para ubicarlo bien. Ayúdanos a confirmarlo.
+- **Letra chica:** AWS n=96, Azure n=62. Google Cloud tiene solo 15 respuestas, muy pocas para ubicarlo bien. Ayúdanos a confirmarlo.
 - **CTA:** Pon tu nube en el mapa
 
-> **Copy para redes:** AWS lidera con +33% sobre la mediana: $4,324 al mes (n=95). Google Cloud marca +25%, pero solo 15 personas nos lo han dicho. Azure queda en +15%. ¿GCP paga más o menos de lo que parece? Ayúdanos a confirmarlo. ¿Cuál es tu nube?
+> **Copy para redes:** AWS lidera con +33% sobre la mediana: $4,324 al mes (n=96). Google Cloud marca +25%, pero solo 15 personas nos lo han dicho. Azure queda en +15%. ¿GCP paga más o menos de lo que parece? Ayúdanos a confirmarlo. ¿Cuál es tu nube?
 > `#SGTechPulse #AWS #Azure #GoogleCloud #DevOps`
 
 ### 05 · Lenguaje — `t-red`
@@ -191,24 +191,24 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 
 ### 06 · Mapa de LATAM — `t-slate`
 - **Kicker:** ¿Cuánto se gana en tu país?
-- **Cifra:** 90% (`stat.sm`)
-- **Head:** 90% de las respuestas son de México. El resto de LATAM casi no aparece.
+- **Cifra:** 91% (`stat.sm`)
+- **Head:** 91% de las respuestas son de México. El resto de LATAM casi no aparece.
 - **Sub:** Colombia −7% y Argentina −20%, con apenas 9 y 8 salarios reportados. No alcanza para saberlo.
-- **Letra chica:** 712 de 787 respuestas son de México. Tu país está en blanco hasta que respondas.
+- **Letra chica:** 717 de 792 respuestas son de México. Tu país está en blanco hasta que respondas.
 - **CTA:** Tu país te necesita
 
-> **Copy para redes:** 90% de las respuestas son de México. Colombia y Argentina: 12 y 11 respuestas. El resto, un puñado. No alcanza para saber cuánto se gana en tu país. El mapa de sueldos de LATAM lo está dibujando México solo. Tu país está en blanco.
+> **Copy para redes:** 91% de las respuestas son de México. Colombia y Argentina: 12 y 11 respuestas. El resto, un puñado. No alcanza para saber cuánto se gana en tu país. El mapa de sueldos de LATAM lo está dibujando México solo. Tu país está en blanco.
 > `#SGTechPulse #TechLATAM #Colombia #Peru #Chile #Argentina`
 
 ### 07 · Mapa de México — `t-teal`
 - **Kicker:** ¿Cuánto se gana en tu región?
 - **Cifra:** −25% (`stat.sm`)
 - **Head:** Monterrey, la meca del norte, reporta 25% menos que la mediana.
-- **Sub:** CDMX manda (+26%). Aguascalientes sorprende (+12%). Monterrey se queda atrás (−25%). El mapa no es el que crees.
-- **Letra chica:** CDMX n=224, Monterrey n=95, Aguascalientes n=22: direccional. Tu ciudad casi no aparece hasta que respondas.
+- **Sub:** CDMX manda (+27%). Aguascalientes sorprende (+17%). Monterrey se queda atrás (−25%). El mapa no es el que crees.
+- **Letra chica:** CDMX n=225, Monterrey n=95, Aguascalientes n=23: direccional. Tu ciudad casi no aparece hasta que respondas.
 - **CTA:** Pon tu ciudad en el mapa
 
-> **Copy para redes:** Sorpresa: Monterrey reporta 25% menos que la mediana, mientras CDMX manda con +26% y Aguascalientes sorprende con +12%. ¿De verdad tu ciudad gana eso? Ponla en el mapa.
+> **Copy para redes:** Sorpresa: Monterrey reporta 25% menos que la mediana, mientras CDMX manda con +27% y Aguascalientes sorprende con +17%. ¿De verdad tu ciudad gana eso? Ponla en el mapa.
 > `#SGTechPulse #Monterrey #CDMX #Guadalajara #SalariosTech`
 
 **Nota de regiones:** los sueldos se agruparon por ciudad en seis regiones. Noroeste (Tijuana, Culiacán, Hermosillo, Durango), Noreste (Monterrey, Saltillo, Torreón), Bajío (Guadalajara, Querétaro, León, Aguascalientes, SLP), Centro (CDMX, Edomex, Puebla, Toluca), Sur (Guerrero, Oaxaca, Chiapas), Sureste (Veracruz, Mérida, Cancún). "Sureste" cubre lo que a veces se llama sur/sureste.
@@ -229,12 +229,12 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 ### 09 · Seguridad — `t-violet`
 - **Kicker:** ¿Cuánto vale tu rol?
 - **Cifra:** 1.5×
-- **Head:** Seguridad/InfoSec reporta 1.5× la mediana. Empata con liderazgo ejecutivo.
+- **Head:** Seguridad/InfoSec reporta 1.5× la mediana. Casi lo mismo que liderazgo ejecutivo.
 - **Sub:** $4,973 USD al mes vs $3,243 de la mediana general.
 - **Letra chica:** Solo 15 respuestas en seguridad: muy pocas para asegurarlo. ¿Trabajas en seguridad? Cuéntanos.
 - **CTA:** Demuéstralo
 
-> **Copy para redes:** Seguridad/InfoSec reporta 1.5× la mediana: $4,973 al mes. Es lo mismo que reporta liderazgo ejecutivo. Con 15 respuestas es un indicio, no un veredicto. ¿Trabajas en seguridad? Demuéstralo.
+> **Copy para redes:** Seguridad/InfoSec reporta 1.5× la mediana: $4,973 al mes. Es casi lo mismo que reporta liderazgo ejecutivo. Con 15 respuestas es un indicio, no un veredicto. ¿Trabajas en seguridad? Demuéstralo.
 > `#SGTechPulse #InfoSec #Ciberseguridad #SalariosTech`
 
 ### 10 · Industria — `t-red`
@@ -253,7 +253,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** 3.1×
 - **Head:** Con 11+ años se reporta más de 3× lo del que empieza.
 - **Sub:** 0-2 años $1,378 · 3-5 $2,162 · 6-10 $3,243 · 11+ $4,324 al mes.
-- **Letra chica:** Mediana USD/mes, residentes en México (n=638). Los primeros años son los más baratos.
+- **Letra chica:** Mediana USD/mes, residentes en México (n=643). Los primeros años son los más baratos.
 - **CTA:** Pon tus años sobre la mesa
 
 > **Copy para redes:** Con 11+ años se reporta más de 3× lo del que empieza: $4,324 vs $1,378 al mes. Los primeros años son los más baratos, y nadie te lo dice. ¿En qué tramo vas? Pon tus años sobre la mesa.
@@ -264,7 +264,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** +75%
 - **Head:** El remoto total paga 75% más que el presencial.
 - **Sub:** Remoto $3,784 vs presencial $2,162 al mes. El híbrido queda en medio.
-- **Letra chica:** Mediana USD/mes, residentes en México. Remoto n=267, presencial n=110. Muestra preliminar.
+- **Letra chica:** Mediana USD/mes, residentes en México. Remoto n=271, presencial n=110. Muestra preliminar.
 - **CTA:** Presume tu modalidad
 
 > **Copy para redes:** El remoto total paga 75% más que el presencial: $3,784 vs $2,162 al mes. ¿Te están pagando la oficina? Presume tu modalidad.
@@ -275,7 +275,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** +64%
 - **Head:** Quien recibe acciones reporta 64% más que quien no las recibe.
 - **Sub:** Con equity $5,135 vs $3,135 sin equity. Casi 1 de cada 5 lo recibe.
-- **Letra chica:** n=109 con acciones/RSU, residentes en México. Lo recibe 18% de quienes respondieron. Mediana de salario base USD/mes. El equity va aparte.
+- **Letra chica:** n=111 con acciones/RSU, residentes en México. Lo recibe 18% de quienes respondieron. Mediana de salario base USD/mes. El equity va aparte.
 - **CTA:** ¿Te toca del pastel?
 
 > **Copy para redes:** Quien recibe acciones reporta 64% más que quien no ($5,135 vs $3,135), y casi 1 de cada 5 lo recibe. El sueldo base es solo una parte. ¿A ti te toca del pastel?
@@ -283,13 +283,13 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 
 ### 14 · Certificaciones — `t-violet`
 - **Kicker:** ¿Tu certificación se paga sola?
-- **Cifra:** +11% (`stat.sm`)
-- **Head:** En la muestra, quien tiene certificación reporta 11% más.
-- **Sub:** Con cert $3,486 vs sin cert $3,135 al mes. Una diferencia pequeña.
-- **Letra chica:** n=324 vs 318, residentes en México. ¿Tu certificación te subió el sueldo? Demuéstranos que sí.
+- **Cifra:** +8% (`stat.sm`)
+- **Head:** Quien tiene certificación reporta 8% más. Todavía podría ser azar.
+- **Sub:** Con cert $3,486 vs sin cert $3,216 al mes. El margen de error incluye el cero.
+- **Letra chica:** n=326 vs 321, residentes en México. ¿Tu certificación te subió el sueldo? Demuéstranos que sí.
 - **CTA:** Demuéstranos que sí
 
-> **Copy para redes:** ¿La certificación se paga sola? En la muestra, un poco: con cert $3,486 vs sin cert $3,135 al mes, 11% más. ¿A ti la certificación te subió el sueldo? Demuéstranos que sí.
+> **Copy para redes:** ¿La certificación se paga sola? No está claro: con cert $3,486 vs sin cert $3,216 al mes, 8% más. La diferencia es tan chica que todavía podría ser azar. ¿A ti la certificación te subió el sueldo? Demuéstranos que sí.
 > `#SGTechPulse #Certificaciones #AWS #Scrum #SalariosTech`
 
 ### 15 · Rol en IA — `t-violet`
@@ -308,21 +308,21 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 - **Cifra:** 50%
 - **Head:** Instruye a agentes de IA y ya casi no programa a mano.
 - **Sub:** 29% programa a mano con apoyo de IA · 19% la usa solo de vez en cuando.
-- **Letra chica:** 117 de 232 que respondieron la pregunta de generación de código. La encuesta sigue abierta.
+- **Letra chica:** 118 de 234 que respondieron la pregunta de generación de código. La encuesta sigue abierta.
 - **CTA:** Cuéntanos cómo programas
 
-> **Copy para redes:** La forma de programar ya cambió: la mitad de quienes nos contaron cómo programan ya casi no lo hace a mano. Instruye a agentes de IA y revisa el resultado (117 de 232). ¿Tú todavía picas código línea por línea o ya le hablas a la IA?
+> **Copy para redes:** La forma de programar ya cambió: la mitad de quienes nos contaron cómo programan ya casi no lo hace a mano. Instruye a agentes de IA y revisa el resultado (118 de 234). ¿Tú todavía picas código línea por línea o ya le hablas a la IA?
 > `#SGTechPulse #VibeCoding #IA #DevLATAM`
 
 ### 17 · Roles 100% IA — `t-slate`
 - **Kicker:** ¿Ya tienes un rol 100% IA?
-- **Cifra:** 73 (`stat.sm`)
-- **Head:** 73 personas ya tienen un puesto enfocado 100% en IA.
+- **Cifra:** 74 (`stat.sm`)
+- **Head:** 74 personas ya tienen un puesto enfocado 100% en IA.
 - **Sub:** GenAI/LLM engineer, AI product manager, prompt manager: los nuevos títulos del sector.
-- **Letra chica:** 73 de 787 respuestas. Rol abierto, no una lista cerrada. Mercado apenas naciendo.
+- **Letra chica:** 74 de 792 respuestas. Rol abierto, no una lista cerrada. Mercado apenas naciendo.
 - **CTA:** Preséntate
 
-> **Copy para redes:** Ya son 73 las personas con un puesto 100% enfocado en IA: GenAI/LLM engineer, AI product manager, prompt manager, ML engineer. El mercado apenas se está formando. Si tu rol ya es así, cuéntanos y ayúdanos a dibujar el mapa.
+> **Copy para redes:** Ya son 74 las personas con un puesto 100% enfocado en IA: GenAI/LLM engineer, AI product manager, prompt manager, ML engineer. El mercado apenas se está formando. Si tu rol ya es así, cuéntanos y ayúdanos a dibujar el mapa.
 > `#SGTechPulse #IA #CarrerasIA #TechLATAM`
 
 ### 18 · Llamado a la acción (fija) — `t-cta`
@@ -340,7 +340,7 @@ Para cada tarjeta: tema de color, textos exactos y la copia lista para redes (co
 
 - **Frameworks:** la encuesta 2026 no capturó el framework principal (solo si el stack cambió en 18 meses). Para tener una tarjeta de frameworks en la próxima ola, hay que **agregar la pregunta** al cuestionario.
 - **Más ángulos disponibles** para extender la campaña más allá de 16 semanas: premium por rol (frontend/backend/data), remuneración total vs base, tasa de ahorro / costo de vida, neurodivergencia (con trato respetuoso), segundo idioma, y profundizar por país conforme lleguen respuestas.
-- **IA todavía tiene tela de dónde cortar:** confianza en que las habilidades sigan siendo relevantes en 3 años (3.3/5 promedio, sin explotar en tarjeta), corte de vibe coding por seniority o rol, y seguir recalculando el bloque de IA (15-17) contra cada corte nuevo conforme siga creciendo la muestra (hoy 787 respuestas).
+- **IA todavía tiene tela de dónde cortar:** confianza en que las habilidades sigan siendo relevantes en 3 años (3.3/5 promedio, sin explotar en tarjeta), corte de vibe coding por seniority o rol, y seguir recalculando el bloque de IA (15-17) contra cada corte nuevo conforme siga creciendo la muestra (hoy 792 respuestas).
 - **Cada corte nuevo de datos** actualiza las cifras. Antes de reusar una tarjeta en una ola posterior, recalcular su número.
 
 ---

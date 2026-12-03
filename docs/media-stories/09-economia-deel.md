@@ -16,4 +16,4 @@ Antes de leer esto como la salida soñada, vale una nota fina. Ese mejor sueldo 
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Empleador con sede en el extranjero: 14% de quienes respondieron (n=681). Mediana de salario base de 85,000 pesos (n=86) contra 60,000 de empleador local (n=556), una diferencia cercana al 42%. Esquemas más frecuentes: representante local, contratista independiente e intermediario tipo Deel o Remote. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Empleador con sede en el extranjero: 14% de quienes respondieron (n=686). Mediana de salario base de 85,000 pesos (n=87) contra 60,000 de empleador local (n=560), una diferencia cercana al 42%. Esquemas más frecuentes: representante local, contratista independiente e intermediario tipo Deel o Remote. Preliminar y de muestra autoseleccionada._

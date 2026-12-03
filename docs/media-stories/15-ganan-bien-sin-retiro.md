@@ -8,7 +8,7 @@ El tech mexicano gana arriba de la mediana nacional y aun así no se blinda para
 
 - 15% no ahorra nada de su ingreso mensual.
 - 31% ahorra menos del 10%.
-- 26% no mete nada a un fondo de retiro como la AFORE. Es uno de cada cuatro.
+- 27% no mete nada a un fondo de retiro como la AFORE. Es uno de cada cuatro.
 - 16% arrastra deuda educativa.
 - 14% tiene un segundo empleo para completar.
 
@@ -28,4 +28,4 @@ Un sector que gana bien y no aparta nada está construyendo una generación de c
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. No ahorra nada 15%, ahorra menos del 10% el 31%, sin fondo de retiro 26%, con deuda educativa 16%, con segundo empleo 14%, sin seguridad social 12%. Vacaciones mediana de 16 días, con 32% en 12 o menos. Porcentajes sobre quienes respondieron cada pregunta. Cifras autorreportadas. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. No ahorra nada 15%, ahorra menos del 10% el 31%, sin fondo de retiro 27%, con deuda educativa 16%, con segundo empleo 14%, sin seguridad social 12%. Vacaciones mediana de 16 días, con 32% en 12 o menos. Porcentajes sobre quienes respondieron cada pregunta. Cifras autorreportadas. Preliminar y de muestra autoseleccionada._

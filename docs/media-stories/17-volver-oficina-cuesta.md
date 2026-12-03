@@ -20,4 +20,4 @@ Las empresas que están forzando el regreso total a la oficina compiten por tale
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base por modalidad: totalmente remoto 70,000 pesos (n=267), híbrido 60,600 (n=265), totalmente presencial 40,000 (n=110). Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base por modalidad: totalmente remoto 70,000 pesos (n=271), híbrido 60,800 (n=266), totalmente presencial 40,000 (n=110). Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._

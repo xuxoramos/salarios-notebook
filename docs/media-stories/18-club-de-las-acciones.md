@@ -20,4 +20,4 @@ Cuando se habla de cuánto gana alguien en tech, casi siempre se habla del sueld
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base con equity 95,000 pesos (n=109) contra sin equity 58,000 (n=511). Recibe acciones el 18% de quienes respondieron (n=623), casi 1 de cada 5. El valor del equity no está incluido, es salario base. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base con equity 95,000 pesos (n=111) contra sin equity 58,000 (n=513). Recibe acciones el 18% de quienes respondieron (n=627), casi 1 de cada 5. El valor del equity no está incluido, es salario base. Preliminar y de muestra autoseleccionada._

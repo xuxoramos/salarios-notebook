@@ -5,7 +5,8 @@ so the figures never go stale: re-run this after any dump refresh and the PNGs
 follow the data. Do not hardcode findings here. Matches docs/GENDER_FINDINGS_2026.md.
 Outputs PNGs to figures/.
 """
-import os, glob
+import os, glob, math
+from datetime import datetime
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
@@ -19,14 +20,17 @@ os.makedirs(OUT, exist_ok=True)
 
 # ── data ────────────────────────────────────────────────────────────
 def find_dump():
-    cands = sorted(glob.glob(os.path.join(HERE, "..", "..", "data", "Responses*Encuesta*Salarios*.csv")))
+    cands = glob.glob(os.path.join(HERE, "..", "..", "data", "Responses*Encuesta*Salarios*.csv"))
     if not cands:
         raise SystemExit("dump not found under data/")
-    return cands[-1]
+    # latest by the date in the filename ("... - 03 December 2026.csv"), not alphabetically
+    return max(cands, key=lambda p: datetime.strptime(os.path.basename(p)[:-4].rsplit(" - ", 1)[1], "%d %B %Y"))
 
 df = pd.read_csv(find_dump())
 c = list(df.columns)
-def S(i): return df[c[i]].astype(str).str.strip()
+def S(i):
+    # Missing answers become the literal "nan" (same as build_data.py), so `!= "nan"` really drops them.
+    return df[c[i]].astype(str).str.strip().mask(df[c[i]].isna(), "nan")
 def num(i): return pd.to_numeric(S(i).str.replace(",", "").str.replace("$", ""), errors="coerce")
 
 mx = (S(4) == "México")
@@ -69,7 +73,7 @@ def oaxaca():
 OX = oaxaca()
 
 def hc3_residual():
-    """Analytic HC3 robust 95% CI for the adjusted female penalty (same controls)."""
+    """Adjusted female penalty (same controls): point, HC3 robust 95% CI and p-value."""
     d = df[(g.isin(["Femenino", "Masculino"])) & mx & norm.notna()].copy()
     e_ = num(9).reindex(d.index); d = d[e_.notna()]; e_ = e_[e_.notna()]
     fem = (S(3).reindex(d.index) == "Femenino").values.astype(float)
@@ -81,8 +85,8 @@ def hc3_residual():
     w = np.where(h < 0.9999, r ** 2 / np.clip(1 - h, 1e-12, None) ** 2, 0.0)
     se = np.sqrt((XtXi @ (X.T * w) @ X @ XtXi)[1, 1])
     pen = lambda x: 100 * (1 - np.exp(x))
-    return pen(b[1]), pen(b[1] + 1.96 * se), pen(b[1] - 1.96 * se)
-RES_PT, RES_LO, RES_HI = hc3_residual()
+    return pen(b[1]), pen(b[1] + 1.96 * se), pen(b[1] - 1.96 * se), math.erfc(abs(b[1] / se) / math.sqrt(2))
+RES_PT, RES_LO, RES_HI, RES_P = hc3_residual()
 
 MEN = "#94a3b8"; WOMEN = "#e11d48"; INK = "#0f172a"; MUTED = "#64748b"; GRID = "#e2e8f0"
 plt.rcParams.update({
@@ -147,7 +151,8 @@ save(fig, "fig3_vanishing.png")
 
 # ── Fig 4: Oaxaca explained vs unexplained ──────────────────────────
 exp_pct = round(100*OX["exp_share"]); unexp_pct = 100-exp_pct
-zero_txt = "apenas se distingue del cero" if RES_LO > 0 else "toca el cero"
+# same bands as phrases.js, so the wording does not flip each time p crosses 0.05
+zero_txt = "se distingue del cero" if RES_P < 0.01 else "en el límite del cero" if RES_P < 0.10 else "no se distingue del cero"
 fig, ax = plt.subplots(figsize=(9.5, 3.4))
 ax.barh([0], [exp_pct], color="#cbd5e1", label="Explicado por composición")
 ax.barh([0], [unexp_pct], left=[exp_pct], color=WOMEN, label="Residuo sin explicar")
@@ -156,7 +161,7 @@ ax.text(exp_pct+unexp_pct/2, 0, f"{unexp_pct}%\nsin explicar", ha="center", va="
 ax.set_xlim(0, 100); ax.set_yticks([]); ax.grid(False); ax.set_xlabel("Proporción de la brecha cruda (%)", labelpad=8)
 ax.set_title("La mayor parte es escalera: queda un residuo chico", fontsize=16, fontweight="bold", loc="left", pad=10)
 ax.spines[["top", "right", "left"]].set_visible(False)
-fig.text(0.5, -0.16, f"Residuo ajustado ≈ {RES_PT:.0f}%  ·  IC 95% {RES_LO:.0f}% a {RES_HI:.0f}%  ·  {zero_txt}, no se convierte a pesos",
+fig.text(0.5, -0.16, f"Residuo ajustado ≈ {RES_PT:.0f}%  ·  IC 95% {RES_LO:.1f}% a {RES_HI:.1f}%  ·  {zero_txt}, no se convierte a pesos",
          ha="center", color=WOMEN, fontsize=14, fontweight="bold")
 save(fig, "fig4_oaxaca.png")
 

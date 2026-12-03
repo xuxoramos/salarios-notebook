@@ -8,7 +8,7 @@ Trabajar en una empresa chica cuesta en el tech mexicano. Las medianas de salari
 
 - 1 a 10 empleados, 40,000 pesos al mes, un tercio abajo de la mediana nacional.
 - 11 a 50, 57,000.
-- 51 a 200, 52,000.
+- 51 a 200, 53,000.
 - 201 a 1000, 60,000.
 - 1001 a 5000, 70,000.
 - Más de 5000, 74,675, la más alta.
@@ -30,4 +30,4 @@ La narrativa romántica de la startup dice que entras barato hoy para ganar en g
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base por tamaño de empresa: 1 a 10 empleados 40,000 pesos (n=32), 11 a 50 57,000 (n=73), 51 a 200 52,000 (n=103), 201 a 1000 60,000 (n=171), 1001 a 5000 70,000 (n=113), más de 5000 74,675 (n=150). En octubre el tramo de 1 a 10 marcaba 30,000 pesos con 23 respuestas. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base por tamaño de empresa: 1 a 10 empleados 40,000 pesos (n=32), 11 a 50 57,000 (n=73), 51 a 200 53,000 (n=105), 201 a 1000 60,000 (n=172), 1001 a 5000 70,000 (n=113), más de 5000 74,675 (n=152). En octubre el tramo de 1 a 10 marcaba 30,000 pesos con 23 respuestas. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._

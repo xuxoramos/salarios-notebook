@@ -1,6 +1,6 @@
 # Historias para medios · SG Tech Pulse 2026
 
-Piezas cortas pensadas para prensa y redes, sacadas del volcado de respuestas del 19 de noviembre de 2026. Están escritas en español de México, en tono cercano y con oraciones completas. Cada una sigue la misma estructura de tres partes:
+Piezas cortas pensadas para prensa y redes, sacadas del volcado de respuestas del 3 de diciembre de 2026. Están escritas en español de México, en tono cercano y con oraciones completas. Cada una sigue la misma estructura de tres partes:
 
 1. La afirmación, que es el gancho.
 2. El matiz, que es lo que explica o complica el dato.
@@ -10,7 +10,7 @@ Piezas cortas pensadas para prensa y redes, sacadas del volcado de respuestas de
 
 **Género**
 - [01 · La desaparición](01-genero-desaparicion.md). Mayoría en el medio y apenas un tercio arriba.
-- [02 · Un techo grande y una multa chica](02-genero-brecha-controlada.md). 39% en crudo. La parte sólida es el ascenso, y la multa por el mismo perfil ya se distingue del cero, aunque por poco.
+- [02 · Un techo grande y una multa chica](02-genero-brecha-controlada.md). 39% en crudo. La parte sólida es el ascenso, y la multa por el mismo perfil está en el límite de distinguirse del cero.
 - [03 · La pausa que cuesta la carrera](03-genero-pausa-carrera.md). Ellas interrumpen más del doble.
 - [04 · No es el sueldo, es sentirse segura](04-genero-seguridad-cultura.md). Acoso y cultura como motivo de salida.
 - [10 · La salida que no rescata](10-genero-salida-no-rescata.md). Con empleador extranjero, la brecha se hace más ancha.
@@ -30,7 +30,7 @@ Piezas cortas pensadas para prensa y redes, sacadas del volcado de respuestas de
 - [19 · Qué lenguaje paga más](19-que-stack-paga-mas.md). Java arriba, JavaScript abajo.
 - [20 · Tu sueldo depende del código postal](20-codigo-postal.md). CDMX manda, Monterrey sorprende por lo bajo.
 - [21 · El castigo de la startup](21-castigo-de-la-startup.md). La microempresa paga un tercio menos que la mediana.
-- [22 · ¿Sirve certificarse?](22-sirve-certificarse.md). Sí, pero solo 11%.
+- [22 · ¿Sirve certificarse?](22-sirve-certificarse.md). No está claro. La diferencia es de 8% y su margen de error incluye el cero.
 
 **Formación y credenciales**
 - [13 · El bootcamp no paga lo que promete](13-bootcamp-no-paga.md). Queda debajo de la escuela, del trabajo y hasta de los cursos en línea.
@@ -44,11 +44,11 @@ Piezas cortas pensadas para prensa y redes, sacadas del volcado de respuestas de
 
 ## Para qué medios
 
-Estas piezas se van a compartir con El Economista, El Financiero, Milenio y Expansión, que son medios nacionales mexicanos. Por eso todas usan solo a las personas que residen en México (712 respuestas: 416 hombres y 287 mujeres). Los datos de género están alineados con los [Hallazgos de Género](../GENDER_FINDINGS_2026_ES_MX.md) y el resto se apoya en los [Hallazgos Generales](../GENERAL_FINDINGS_2026_ES_MX.md), tomando el corte de México.
+Estas piezas se van a compartir con El Economista, El Financiero, Milenio y Expansión, que son medios nacionales mexicanos. Por eso todas usan solo a las personas que residen en México (717 respuestas: 418 hombres y 290 mujeres). Los datos de género están alineados con los [Hallazgos de Género](../GENDER_FINDINGS_2026_ES_MX.md) y el resto se apoya en los [Hallazgos Generales](../GENERAL_FINDINGS_2026_ES_MX.md), tomando el corte de México.
 
 ## Nota metodológica (léela antes de publicar)
 
-- La muestra son 787 respuestas en total, de las cuales el 90% reside en México. Estas piezas usan el corte de México, que son 712 respuestas. La encuesta sigue abierta y la muestra es autoseleccionada, no probabilística, así que describe a quienes quisieron responder y no al mercado entero. Trátese como preliminar.
+- La muestra son 792 respuestas en total, de las cuales el 91% reside en México. Estas piezas usan el corte de México, que son 717 respuestas. La encuesta sigue abierta y la muestra es autoseleccionada, no probabilística, así que describe a quienes quisieron responder y no al mercado entero. Trátese como preliminar.
 - El salario es el base bruto mensual. Los reportes en dólares se convierten a pesos con un tipo de cambio de 18.5, y las conclusiones se sostienen entre 17 y 20. Se recortan valores fuera de un rango aproximado de 8,000 a 400,000 pesos.
 - Los porcentajes se calculan sobre quienes respondieron cada pregunta. Por eso algunas cifras cambian respecto a la versión de octubre, que contaba como "no" a quien no respondía.
 - Salvo donde se menciona un modelo con controles, las cifras son asociaciones, no relaciones causales. Las medianas por grupo describen a la muestra.

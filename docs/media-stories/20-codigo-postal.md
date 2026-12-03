@@ -6,9 +6,9 @@
 
 En el tech mexicano la geografía todavía manda, aunque medio sector trabaje remoto. Las medianas por ciudad se abren mucho:
 
-- CDMX 75,610 pesos al mes, un 26% arriba de la mediana nacional.
-- Aguascalientes 67,300, un 12% arriba.
-- Guadalajara 67,000, prácticamente igual.
+- CDMX 76,220 pesos al mes, un 27% arriba de la mediana nacional.
+- Aguascalientes 70,000, un 17% arriba.
+- Guadalajara 66,500, un 11% arriba.
 - Monterrey 45,156, un 25% debajo.
 
 La capital paga, y el norte industrial sorprende por lo bajo.
@@ -27,4 +27,4 @@ Si el trabajo remoto paga 75% más que el presencial y además la CDMX sigue arr
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base por ciudad: CDMX 75,610 pesos (n=224), Aguascalientes 67,300 (n=22), Guadalajara 67,000 (n=85), Querétaro 66,500 (n=28), Monterrey 45,156 (n=95). No ajustado por costo de vida. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base por ciudad: CDMX 76,220 pesos (n=225), Aguascalientes 70,000 (n=23), Guadalajara 66,500 (n=86), Querétaro 66,500 (n=28), Monterrey 45,156 (n=95). No ajustado por costo de vida. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._

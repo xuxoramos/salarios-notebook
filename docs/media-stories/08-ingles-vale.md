@@ -16,4 +16,4 @@ De todas las palancas de sueldo, esta es la que más está en tus manos. No pued
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Mediana de salario base según la frecuencia de uso del inglés en el trabajo: nunca 36,600 pesos (n=47), todo el tiempo 80,000 (n=160). Es asociación, sin ajustar por experiencia. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Mediana de salario base según la frecuencia de uso del inglés en el trabajo: nunca 36,600 pesos (n=47), todo el tiempo 80,000 (n=162). Es asociación, sin ajustar por experiencia. Preliminar y de muestra autoseleccionada._

@@ -10,8 +10,8 @@ La nueva forma de programar consiste en darle instrucciones a agentes de IA y re
 
 Lo que sí está claro es que ese flujo de trabajo paga más.
 
-- Quienes programan con agentes tienen una mediana de 77,500 pesos al mes. El resto se queda en 58,000. Son casi 20,000 pesos de diferencia.
-- Entre seniors, quienes usan agentes ganan 18% más que sus pares: 80,000 contra 68,000 pesos.
+- Quienes programan con agentes tienen una mediana de 78,000 pesos al mes. El resto se queda en 58,000. Son 20,000 pesos de diferencia.
+- Entre seniors, quienes usan agentes ganan 16% más que sus pares: 80,000 contra 69,000 pesos.
 - Es asociación, no causalidad. Quien usa agentes puede ganar más por otras razones.
 
 Si la adopción resulta despareja entre géneros, la práctica que se reparte de forma desigual es justo la que se asocia con mejor salario.
@@ -22,4 +22,4 @@ Las brechas salariales no nacen de golpe, se van programando. Por eso conviene m
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Respuesta "doy instrucciones a agentes y reviso" dentro del rol de desarrollo de software: hombres 50% (n=133), mujeres 35% (n=43). Prueba exacta de Fisher, p≈0.11: la diferencia no es estadísticamente concluyente. Mediana salarial de quienes usan agentes 77,500 pesos contra 58,000 del resto, y dentro de senior 80,000 contra 68,000. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Respuesta "doy instrucciones a agentes y reviso" dentro del rol de desarrollo de software: hombres 50% (n=135), mujeres 35% (n=43). Prueba exacta de Fisher, p≈0.11: la diferencia no es estadísticamente concluyente. Mediana salarial de quienes usan agentes 78,000 pesos contra 58,000 del resto, y dentro de senior 80,000 contra 69,000. Es asociación, no causalidad. Preliminar y de muestra autoseleccionada._

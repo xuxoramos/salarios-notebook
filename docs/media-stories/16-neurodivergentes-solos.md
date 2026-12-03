@@ -22,4 +22,4 @@ Un sector que depende de la concentración profunda y del pensamiento distinto n
 
 ---
 
-_Dato: SG Tech Pulse 2026, volcado del 19 de noviembre de 2026, residentes en México. Se identifican neurodivergentes 15% (87 de las personas que respondieron esa pregunta). De quienes respondieron sobre apoyo de su empresa, 70% dice que no recibe ningún ajuste (58 de 83). Celdas chicas, tema sensible, solo prevalencia y brecha de apoyo. Preliminar y de muestra autoseleccionada._
+_Dato: SG Tech Pulse 2026, volcado del 3 de diciembre de 2026, residentes en México. Se identifican neurodivergentes 15% (87 de las personas que respondieron esa pregunta). De quienes respondieron sobre apoyo de su empresa, 70% dice que no recibe ningún ajuste (58 de 83). Celdas chicas, tema sensible, solo prevalencia y brecha de apoyo. Preliminar y de muestra autoseleccionada._
