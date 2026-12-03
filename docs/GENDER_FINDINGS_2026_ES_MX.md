@@ -104,6 +104,7 @@ Descriptivo, solo mujeres, residentes en México. Celdas bajo umbral suprimidas.
 
 - **~25%** reporta haberse sentido insegura o haber sufrido acoso en su empleador actual ("rara vez" 42 + "frecuentemente" 13, de 219 respuestas sustantivas, 224 si se incluye "prefiero no responder"). Cerca de una de cada cuatro, con 13 que lo viven de forma *frecuente*.
 - **65%** dice que su empleador **no tiene ningún programa formal** para promover mujeres a liderazgo (n=222).
+- **54%** no participa en **ninguna red o comunidad de mujeres en tech** (n=224).
 - **54%** son 20% o menos de su grupo de pares (mediana 20% de pares mujeres, n=198). Una clara minoría entre sus pares de puesto.
 
 ---

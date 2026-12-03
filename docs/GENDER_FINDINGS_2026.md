@@ -104,6 +104,7 @@ Descriptive, women-only, Mexico residents. Cells below threshold suppressed. Per
 
 - **~25%** report having felt unsafe or experienced harassment at their current employer ("rara vez" 42 + "frecuentemente" 13, of 219 substantive answers, 224 including "prefiero no responder"). Roughly one in four, with 13 reporting it happens *frequently*.
 - **65%** say their employer has **no formal program** to promote women into leadership (n=222).
+- **54%** take part in **no women-in-tech network or community** (n=224).
 - **54%** are 20% or less of their peer group (median 20% female peers, n=198). A clear minority among people in a similar role.
 
 ---
